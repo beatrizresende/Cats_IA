@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Cats_IA/Cats_IA.csproj" />
+  <Project Path="MCPServer/MCPServer.csproj" />
+</Solution>
